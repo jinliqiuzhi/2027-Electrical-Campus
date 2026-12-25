@@ -1,8 +1,8 @@
 # 2027 电气自动化校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的电气自动化方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **146** 个，每天自动更新。
+最近 30 天企业官网新发布的电气自动化方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **138** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>146</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/electrical.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_electrical_campus">锦鲤求职 · 电气自动化校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>138</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/electrical.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_electrical_campus">锦鲤求职 · 电气自动化校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/electrical.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_electrical_campus">
@@ -30,11 +30,52 @@
 
 ## 目录
 
-- [电气设计工程师](#电气设计工程师)（39）
-- [电气工程师](#电气工程师)（36）
-- [自动化工程师](#自动化工程师)（35）
-- [电力工程师](#电力工程师)（15）
-- [其他](#其他)（21）
+- [自动化工程师](#自动化工程师)（36）
+- [电气设计工程师](#电气设计工程师)（35）
+- [电气工程师](#电气工程师)（33）
+- [电力工程师](#电力工程师)（14）
+- [其他](#其他)（20）
+
+## 自动化工程师
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **上海港机重工** | **[2027届校招港机重工智能制造岗(J49606)](https://jinliqiuzhi.com/jobs/1224554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-24 | — |
+| **圣农集团** | **[圣农设备储备生(J11920)](https://jinliqiuzhi.com/jobs/1223458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-23 | — |
+| **中国联合重型燃气轮机技术** | **[仪控技术开发](https://jinliqiuzhi.com/jobs/1222002.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
+| ↳ | **[仪控技术开发](https://jinliqiuzhi.com/jobs/1221885.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
+| **北京石晶光电科技** | **[技术工艺岗、工装自动化设计岗](https://jinliqiuzhi.com/jobs/1219702.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-22 | — |
+| **南京梅山智能采矿科技** | **[自动化技术协理](https://jinliqiuzhi.com/jobs/1220612.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-12-22 | — |
+| **中国五洲工程设计集团** | **[产线技术研发岗（控制方向）(J14323)](https://jinliqiuzhi.com/jobs/1217868.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
+| ↳ | **[自控设计岗(J14334)](https://jinliqiuzhi.com/jobs/1217871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
+| **杰瑞股份** | **[27届-PLC控制工程师（燃机方向）-敏电-上海(J14737)](https://jinliqiuzhi.com/jobs/1217044.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-19 | — |
+| **寰宇东方国际集装箱** | **[自动化工程师](https://jinliqiuzhi.com/jobs/1215103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南通 | 2026-12-18 | — |
+| **顺丰** | **[设备与自动化研发岗](https://jinliqiuzhi.com/jobs/1214621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-17 | — |
+| **五矿集团国创中心科技** | **[装备研究院-运动控制工程师(010380)](https://jinliqiuzhi.com/jobs/1213373.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
+| ↳ | **[装备研究院-试验系统研发工程师(010384)](https://jinliqiuzhi.com/jobs/1213369.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
+| ↳ | **[装备研究院-运动控制工程师(010380)](https://jinliqiuzhi.com/jobs/1213284.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
+| ↳ | **[装备研究院-试验系统研发工程师(010384)](https://jinliqiuzhi.com/jobs/1213279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
+| **广东省建筑工程集团有限公司水利水电分公司** | **[自动化技术员](https://jinliqiuzhi.com/jobs/1214086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 赣州 | 2026-12-17 | — |
+| **宜宾人才发展集团** | **[校招-四川省宜宾普拉斯包装材料有限公司-智能制造（工程应用）A000IN](https://jinliqiuzhi.com/jobs/1209294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 宜宾 | 2026-12-15 | — |
+| **翰森制药** | **[工艺自控运维助理工程师(J17195)](https://jinliqiuzhi.com/jobs/1205609.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 常州 | 2026-12-10 | — |
+| **上海振华重工** | **[2027届科技研发岗（博士）(J49492)](https://jinliqiuzhi.com/jobs/1200673.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-09 | — |
+| **佳都科技** | **[工程交付工程师（2027届 越南）](https://jinliqiuzhi.com/jobs/1196951.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-08 | — |
+| **中国成达工程** | **[自控工程师(000977)](https://jinliqiuzhi.com/jobs/1196483.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 成都 | 2026-12-08 | — |
+| **稷下学宫智能科技** | **[非标自动化PLC调试工程师](https://jinliqiuzhi.com/jobs/1196021.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南宁 | 2026-12-07 | — |
+| **Schaeffler** | **[PLC调试工程师Electrical Design SW Eng.(太仓)](https://jinliqiuzhi.com/jobs/1195161.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-07 | — |
+| **零跑汽车** | **[校招-自动化工程师（钱塘）(J18238)](https://jinliqiuzhi.com/jobs/1193387.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-04 | — |
+| ↳ | **[校招-自动化工程师（钱塘）(J18254)](https://jinliqiuzhi.com/jobs/1190222.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-03 | — |
+| **敏视** | **[智能制造工程师](https://jinliqiuzhi.com/jobs/1191403.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州 | 2026-12-03 | — |
+| **航天科技控股集团** | **[控制工程设计师](https://jinliqiuzhi.com/jobs/1185004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-02 | — |
+| ↳ | **[控制工程设计师](https://jinliqiuzhi.com/jobs/1184186.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-02 | — |
+| **三一集团** | **[电芯产线电气工程师](https://jinliqiuzhi.com/jobs/1191058.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-01 | — |
+| ↳ | **[电芯产线电气工程师](https://jinliqiuzhi.com/jobs/1191023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-01 | — |
+| **中核新科科技** | **[中核新科-自动化设计岗(J31657)](https://jinliqiuzhi.com/jobs/1186800.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-12-01 | — |
+| **零跑汽车** | **[校招-涂装设备工程师（金华）(J18555)](https://jinliqiuzhi.com/jobs/1178949.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 金华 | 2026-11-27 | — |
+| **深圳佰维存储科技** | **[自动化工程师（27届）(J12331)](https://jinliqiuzhi.com/jobs/1179091.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 惠州 | 2026-11-27 | — |
+| **佰维存储** | **[自动化工程师（27届）(J12331)](https://jinliqiuzhi.com/jobs/1179089.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 惠州 | 2026-11-27 | — |
+| **金建工程设计** | **[自动化工程师](https://jinliqiuzhi.com/jobs/1175306.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 烟台 | 2026-11-26 | — |
+| **航天新长征大道科技** | **[工控系统工程师](https://jinliqiuzhi.com/jobs/1173559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、大连 | 2026-11-26 | — |
 
 ## 电气设计工程师
 
@@ -75,10 +116,6 @@
 | ↳ | **[电气工程及其自动化设计岗](https://jinliqiuzhi.com/jobs/1184117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、天津、西安 | 2026-12-01 | — |
 | **中国石油工程建设有限公司华北分公司** | **[电气及新能源设计岗](https://jinliqiuzhi.com/jobs/1180338.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 沧州、天津 | 2026-11-30 | — |
 | **山东电工电气集团常州东智变压器** | **[电力变压器设计师](https://jinliqiuzhi.com/jobs/1173718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 常州 | 2026-11-26 | — |
-| **中煤科工集团南京设计研究院** | **[机电工程师](https://jinliqiuzhi.com/jobs/1172430.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 鄂尔多斯 | 2026-11-26 | — |
-| ↳ | **[机电工程师](https://jinliqiuzhi.com/jobs/1172429.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-11-26 | — |
-| ↳ | **[机电工程师](https://jinliqiuzhi.com/jobs/1172136.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 鄂尔多斯 | 2026-11-26 | — |
-| ↳ | **[机电工程师](https://jinliqiuzhi.com/jobs/1172135.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-11-26 | — |
 
 ## 电气工程师
 
@@ -117,49 +154,6 @@
 | **比亚迪** | **[电气工程师](https://jinliqiuzhi.com/jobs/1181101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-11-30 | — |
 | **哈尔滨电机厂** | **[技术开发岗位（镇江公司）](https://jinliqiuzhi.com/jobs/1183021.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 镇江 | 2026-11-30 | — |
 | **零跑汽车** | **[校招-电气工程师（金华）(J18552)](https://jinliqiuzhi.com/jobs/1178950.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 金华 | 2026-11-27 | — |
-| **机械工业北京电工技术经济研究所** | **[电气工程师（试验检测方向）](https://jinliqiuzhi.com/jobs/1173556.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-26 | — |
-| **新华社印务** | **[电气维修](https://jinliqiuzhi.com/jobs/1171708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-11-25 | — |
-| **中科仪半导体设备** | **[电控工程师](https://jinliqiuzhi.com/jobs/1170266.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南通 | 2026-11-25 | — |
-
-## 自动化工程师
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **圣农集团** | **[圣农设备储备生(J11920)](https://jinliqiuzhi.com/jobs/1223458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-23 | — |
-| **中国联合重型燃气轮机技术** | **[仪控技术开发](https://jinliqiuzhi.com/jobs/1222002.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
-| ↳ | **[仪控技术开发](https://jinliqiuzhi.com/jobs/1221885.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
-| **北京石晶光电科技** | **[技术工艺岗、工装自动化设计岗](https://jinliqiuzhi.com/jobs/1219702.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-22 | — |
-| **南京梅山智能采矿科技** | **[自动化技术协理](https://jinliqiuzhi.com/jobs/1220612.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-12-22 | — |
-| **中国五洲工程设计集团** | **[产线技术研发岗（控制方向）(J14323)](https://jinliqiuzhi.com/jobs/1217868.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
-| ↳ | **[自控设计岗(J14334)](https://jinliqiuzhi.com/jobs/1217871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
-| **杰瑞股份** | **[27届-PLC控制工程师（燃机方向）-敏电-上海(J14737)](https://jinliqiuzhi.com/jobs/1217044.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-19 | — |
-| **寰宇东方国际集装箱** | **[自动化工程师](https://jinliqiuzhi.com/jobs/1215103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南通 | 2026-12-18 | — |
-| **顺丰** | **[设备与自动化研发岗](https://jinliqiuzhi.com/jobs/1214621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-17 | — |
-| **五矿集团国创中心科技** | **[装备研究院-运动控制工程师(010380)](https://jinliqiuzhi.com/jobs/1213373.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
-| ↳ | **[装备研究院-试验系统研发工程师(010384)](https://jinliqiuzhi.com/jobs/1213369.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
-| ↳ | **[装备研究院-运动控制工程师(010380)](https://jinliqiuzhi.com/jobs/1213284.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
-| ↳ | **[装备研究院-试验系统研发工程师(010384)](https://jinliqiuzhi.com/jobs/1213279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-17 | — |
-| **广东省建筑工程集团有限公司水利水电分公司** | **[自动化技术员](https://jinliqiuzhi.com/jobs/1214086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 赣州 | 2026-12-17 | — |
-| **宜宾人才发展集团** | **[校招-四川省宜宾普拉斯包装材料有限公司-智能制造（工程应用）A000IN](https://jinliqiuzhi.com/jobs/1209294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 宜宾 | 2026-12-15 | — |
-| **翰森制药** | **[工艺自控运维助理工程师(J17195)](https://jinliqiuzhi.com/jobs/1205609.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 常州 | 2026-12-10 | — |
-| **佳都科技** | **[工程交付工程师（2027届 越南）](https://jinliqiuzhi.com/jobs/1196951.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-08 | — |
-| **中国成达工程** | **[自控工程师(000977)](https://jinliqiuzhi.com/jobs/1196483.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 成都 | 2026-12-08 | — |
-| **稷下学宫智能科技** | **[非标自动化PLC调试工程师](https://jinliqiuzhi.com/jobs/1196021.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南宁 | 2026-12-07 | — |
-| **Schaeffler** | **[PLC调试工程师Electrical Design SW Eng.(太仓)](https://jinliqiuzhi.com/jobs/1195161.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-07 | — |
-| **零跑汽车** | **[校招-自动化工程师（钱塘）(J18238)](https://jinliqiuzhi.com/jobs/1193387.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-04 | — |
-| ↳ | **[校招-自动化工程师（钱塘）(J18254)](https://jinliqiuzhi.com/jobs/1190222.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-03 | — |
-| **敏视** | **[智能制造工程师](https://jinliqiuzhi.com/jobs/1191403.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州 | 2026-12-03 | — |
-| **航天科技控股集团** | **[控制工程设计师](https://jinliqiuzhi.com/jobs/1185004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-02 | — |
-| ↳ | **[控制工程设计师](https://jinliqiuzhi.com/jobs/1184186.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-02 | — |
-| **三一集团** | **[电芯产线电气工程师](https://jinliqiuzhi.com/jobs/1191058.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-01 | — |
-| ↳ | **[电芯产线电气工程师](https://jinliqiuzhi.com/jobs/1191023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-12-01 | — |
-| **中核新科科技** | **[中核新科-自动化设计岗(J31657)](https://jinliqiuzhi.com/jobs/1186800.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-12-01 | — |
-| **零跑汽车** | **[校招-涂装设备工程师（金华）(J18555)](https://jinliqiuzhi.com/jobs/1178949.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 金华 | 2026-11-27 | — |
-| **深圳佰维存储科技** | **[自动化工程师（27届）(J12331)](https://jinliqiuzhi.com/jobs/1179091.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 惠州 | 2026-11-27 | — |
-| **佰维存储** | **[自动化工程师（27届）(J12331)](https://jinliqiuzhi.com/jobs/1179089.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 惠州 | 2026-11-27 | — |
-| **金建工程设计** | **[自动化工程师](https://jinliqiuzhi.com/jobs/1175306.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 烟台 | 2026-11-26 | — |
-| **航天新长征大道科技** | **[工控系统工程师](https://jinliqiuzhi.com/jobs/1173559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、大连 | 2026-11-26 | — |
-| **中信重工机械** | **[电气设计](https://jinliqiuzhi.com/jobs/1170462.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 洛阳 | 2026-11-25 | — |
 
 ## 电力工程师
 
@@ -179,7 +173,6 @@
 | **国电投宁夏能源铝业有限公司临河发电分公司** | **[集控运行员（电力系统自动化）](https://jinliqiuzhi.com/jobs/1215387.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-03 | — |
 | **江苏交通控股** | **[生产技术岗](https://jinliqiuzhi.com/jobs/1187456.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 泰州、徐州、盐城 | 2026-12-01 | — |
 | **万向集团公司** | **[运行值班员（浙江省）](https://jinliqiuzhi.com/jobs/1182687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-11-30 | — |
-| **山东电工电气集团常州东智变压器** | **[电力变压器研发师](https://jinliqiuzhi.com/jobs/1170271.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=%E7%94%B5%E5%8A%9B%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 常州 | 2026-11-25 | — |
 
 ## 其他
 
@@ -205,7 +198,6 @@
 | **哈尔滨电机厂** | **[科研开发岗位（公司本部）](https://jinliqiuzhi.com/jobs/1183015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=other)** | 哈尔滨 | 2026-11-30 | — |
 | **盛虹控股集团** | **[电仪工程师（校招）](https://jinliqiuzhi.com/jobs/1179355.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=other)** | 连云港 | 2026-11-27 | — |
 | **浙江信汇新材料** | **[电仪类](https://jinliqiuzhi.com/jobs/1180404.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=other)** | 嘉兴、盘锦 | 2026-11-27 | — |
-| **移远通信** | **[27届校招-助理硬件工程师（射频方向）](https://jinliqiuzhi.com/jobs/1172885.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_electrical_campus&utm_content=other)** | 桂林 | 2026-11-26 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
