@@ -1,7 +1,1276 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1233137,
+      "title": "集控值班岗（江西公司）",
+      "company": "中国华润有限",
+      "brand": "华润",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://crc.wintalent.cn/wt/CRC/web/index?brandCode=1&recruitType=1#postId=1164006",
+      "status": "open",
+      "cities": [
+        "赣州",
+        "吉安",
+        "抚州",
+        "九江"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "赣州"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "吉安"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "抚州"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "九江"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": null,
+      "years_min": 2,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "2年以上",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T09:36:35",
+      "first_seen_at": "2026-12-31T19:17:36.040659",
+      "last_seen_at": "2026-12-31T19:18:39.165931"
+    },
+    {
+      "id": 1233382,
+      "title": "运行值班员、检修工（一线生产岗位）",
+      "company": "内蒙古霍煤鸿骏铝电有限责任公司电力分公司",
+      "brand": "内蒙古霍煤鸿骏铝电有限责任公司电力分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233840188151827161",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "仪器类",
+        "能源动力类",
+        "电气类",
+        "电子信息类",
+        "自动化类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气类/能源动力类/电子信息类/自动化类/新能源发电工程类/仪器类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T04:33:33",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:35:48.025414"
+    },
+    {
+      "id": 1233280,
+      "title": "运行值班员、检修工（一线生产岗位）",
+      "company": "内蒙古霍煤鸿骏铝电有限责任公司电力分公司",
+      "brand": "内蒙古霍煤鸿骏铝电有限责任公司电力分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233840188151827161",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "仪器类",
+        "能源动力类",
+        "电气类",
+        "电子信息类",
+        "自动化类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气类/能源动力类/电子信息类/自动化类/新能源发电工程类/仪器类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T04:33:33",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:54:01.154825"
+    },
+    {
+      "id": 1233367,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "中电投蒙东能源集团有限责任公司通辽发电总厂",
+      "brand": "中电投蒙东能源集团有限责任公司通辽发电总厂",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233832866457324382",
+      "status": "open",
+      "cities": [
+        "通辽",
+        "兴安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        },
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "兴安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工学",
+        "能源动力类",
+        "电气类"
+      ],
+      "graduation_requirement": "2027年高校毕业生面试提供清单。",
+      "major_requirement": "招聘专业：火电及新能源生产相关理工科专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T03:20:49",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:46:50.338805"
+    },
+    {
+      "id": 1233262,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "中电投蒙东能源集团有限责任公司通辽发电总厂",
+      "brand": "中电投蒙东能源集团有限责任公司通辽发电总厂",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233832866457324382",
+      "status": "open",
+      "cities": [
+        "通辽",
+        "兴安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        },
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "兴安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类"
+      ],
+      "graduation_requirement": "(四)2027年高校毕业生面试提供清单。",
+      "major_requirement": "(二)招聘专业：火电及新能源生产相关理工科专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T03:20:49",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:56:02.200350"
+    },
+    {
+      "id": 1233369,
+      "title": "集控运行(一线生产岗位)",
+      "company": "通辽霍林河坑口发电有限责任公司",
+      "brand": "通辽霍林河坑口发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233825407474862808",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "仪器类",
+        "能源动力类",
+        "电气类",
+        "自动化类",
+        "环境工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "能源动力类，电气类，自动化类，环境工程、仪器类及化学工程与技术类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-12-31T02:06:44",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:46:50.236473"
+    },
+    {
+      "id": 1233264,
+      "title": "集控运行(一线生产岗位)",
+      "company": "通辽霍林河坑口发电有限责任公司",
+      "brand": "通辽霍林河坑口发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233825407474862808",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "仪器类",
+        "能源动力类",
+        "电气类",
+        "自动化类",
+        "环境工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历。能源动力类，电气类，自动化类，环境工程、仪器类及化学工程与技术类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-12-31T02:06:44",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:55:32.094514"
+    },
+    {
+      "id": 1233393,
+      "title": "检修电工（一线生产岗位）",
+      "company": "内蒙古电投能源股份有限公司矿山供电公司",
+      "brand": "内蒙古电投能源股份有限公司矿山供电公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233823611306117851",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "能源动力类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": "学历：2026年国内普通高校全日制本科应届毕业生，或者通过国家教育部学历学位认证的国（境）外院校当年毕业留学生，成绩合格，取得相应的学历、学位",
+      "major_requirement": "专业：电气类,自动化类,能源动力类,电气工程类专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T01:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:33:44.571857"
+    },
+    {
+      "id": 1233381,
+      "title": "集控运行值班员",
+      "company": "国家电投集团内蒙古白音华煤电有限公司坑口发电分公司",
+      "brand": "国家电投集团内蒙古白音华煤电有限公司坑口发电分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233845695658855131",
+      "status": "open",
+      "cities": [
+        "锡林郭勒"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "锡林郭勒"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气工程类/能源动力类/计算机科学与技术类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:35:32.517320"
+    },
+    {
+      "id": 1233375,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "国家电投集团内蒙古能源有限公司赤峰热电厂",
+      "brand": "国家电投集团内蒙古能源有限公司赤峰热电厂",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233832479155292897",
+      "status": "open",
+      "cities": [
+        "赤峰"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "赤峰"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电气类/能源动力类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:45:36.791834"
+    },
+    {
+      "id": 1233279,
+      "title": "集控运行值班员",
+      "company": "国家电投集团内蒙古白音华煤电有限公司坑口发电分公司",
+      "brand": "国家电投集团内蒙古白音华煤电有限公司坑口发电分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233845695658855131",
+      "status": "open",
+      "cities": [
+        "锡林郭勒"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "锡林郭勒"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气工程类/能源动力类/计算机科学与技术类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:53:48.713342"
+    },
+    {
+      "id": 1233272,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "国家电投集团内蒙古能源有限公司赤峰热电厂",
+      "brand": "国家电投集团内蒙古能源有限公司赤峰热电厂",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233832479155292897",
+      "status": "open",
+      "cities": [
+        "赤峰"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "赤峰"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气类/能源动力类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-31T00:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:55:37.117536"
+    },
+    {
+      "id": 1233397,
+      "title": "集控值班员（一线生产岗位）",
+      "company": "内蒙古大板发电有限责任公司",
+      "brand": "内蒙古大板发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233822244617325277",
+      "status": "open",
+      "cities": [
+        "赤峰"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "赤峰"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "招聘专业:电气类、电气工程类、能源动力类、自动化类、控制科学与工程类等。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:32:32.347778"
+    },
+    {
+      "id": 1233380,
+      "title": "运行分场集控巡检员（一线生产岗位）",
+      "company": "国家电投集团内蒙古白音华煤电有限公司赤峰新城热电分公司",
+      "brand": "国家电投集团内蒙古白音华煤电有限公司赤峰新城热电分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233822797778914010",
+      "status": "open",
+      "cities": [
+        "赤峰"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "赤峰"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "化学类",
+        "能源动力类",
+        "电气类",
+        "环境科学与工程类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "环境科学与工程类/化学类/能源动力类/电气类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:43:42.727296"
+    },
+    {
+      "id": 1233366,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "中电投蒙东能源集团有限责任公司通辽盛发热电分公司",
+      "brand": "中电投蒙东能源集团有限责任公司通辽盛发热电分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233865905996565425",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类"
+      ],
+      "graduation_requirement": "二、学历要求：全日制本科及以上应届毕业生。\n四、2027年高校毕业生入职报到材料提供清单。",
+      "major_requirement": "招聘专业：能源动力类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:46:47.009900"
+    },
+    {
+      "id": 1233363,
+      "title": "集控值班员（一线生产岗位）",
+      "company": "国家电投集团内蒙古白音华煤电有限公司铝电分公司自备电厂",
+      "brand": "国家电投集团内蒙古白音华煤电有限公司铝电分公司自备电厂",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233866261237337009",
+      "status": "open",
+      "cities": [
+        "锡林郭勒"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "锡林郭勒"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "能源动力类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "能源动力类/新能源发电工程类/电气类/自动化类/电气工程类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:47:56.918521"
+    },
+    {
+      "id": 1233361,
+      "title": "现场检修工（一线生产岗位）",
+      "company": "通辽热电有限责任公司",
+      "brand": "通辽热电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233868855145929500",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": "学历要求：全日制本科及以上应届毕业生。\n2027年高校毕业生入职报到材料提供清单。",
+      "major_requirement": "招聘专业：电气类,自动化类,能源动力类专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:47:57.793466"
+    },
+    {
+      "id": 1233360,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "通辽热电有限责任公司",
+      "brand": "通辽热电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233868889539218353",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "化学类",
+        "能源动力类",
+        "电气类"
+      ],
+      "graduation_requirement": "全日制本科及以上应届毕业生。\n四、2027年高校毕业生入职报到材料提供清单。",
+      "major_requirement": "招聘专业：电气类,能源动力类,化学类专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:31:32.628159",
+      "last_seen_at": "2026-12-31T19:47:40.590048"
+    },
+    {
+      "id": 1233295,
+      "title": "集控值班员（一线生产岗位）",
+      "company": "内蒙古大板发电有限责任公司",
+      "brand": "内蒙古大板发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233822244617325277",
+      "status": "open",
+      "cities": [
+        "赤峰"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "赤峰"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "招聘专业:电气类、电气工程类、能源动力类、自动化类、控制科学与工程类等。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:51:34.146486"
+    },
+    {
+      "id": 1233277,
+      "title": "运行分场集控巡检员（一线生产岗位）",
+      "company": "国家电投集团内蒙古白音华煤电有限公司赤峰新城热电分公司",
+      "brand": "国家电投集团内蒙古白音华煤电有限公司赤峰新城热电分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233822797778914010",
+      "status": "open",
+      "cities": [
+        "赤峰"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "赤峰"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "化学类",
+        "能源动力类",
+        "电气类",
+        "环境科学与工程类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "环境科学与工程类/化学类/能源动力类/电气类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:53:53.384240"
+    },
+    {
+      "id": 1233261,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "中电投蒙东能源集团有限责任公司通辽盛发热电分公司",
+      "brand": "中电投蒙东能源集团有限责任公司通辽盛发热电分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233865905996565425",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类"
+      ],
+      "graduation_requirement": "学历要求：全日制本科及以上应届毕业生。\n2027年高校毕业生入职报到材料提供清单。",
+      "major_requirement": "招聘专业：能源动力类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:55:29.990927"
+    },
+    {
+      "id": 1233256,
+      "title": "现场检修工（一线生产岗位）",
+      "company": "通辽热电有限责任公司",
+      "brand": "通辽热电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233868855145929500",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源动力类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": "二、学历要求：全日制本科及以上应届毕业生。\n四、2027年高校毕业生入职报到材料提供清单。",
+      "major_requirement": "三、招聘专业：电气类,自动化类,能源动力类专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:56:58.543513"
+    },
+    {
+      "id": 1233255,
+      "title": "集控运行值班员（一线生产岗位）",
+      "company": "通辽热电有限责任公司",
+      "brand": "通辽热电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233868889539218353",
+      "status": "open",
+      "cities": [
+        "通辽"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "通辽"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电力工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "化学类",
+        "能源动力类",
+        "电气类"
+      ],
+      "graduation_requirement": "学历要求：全日制本科及以上应届毕业生。\n2027年高校毕业生入职报到材料提供清单。",
+      "major_requirement": "招聘专业：电气类,能源动力类,化学类专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:27:44.388935",
+      "last_seen_at": "2026-12-31T19:56:47.426456"
+    },
     {
       "id": 1231826,
       "title": "仪表工",
@@ -50,7 +1319,7 @@
       "skills": [],
       "posted_at": "2026-12-30T08:58:00",
       "first_seen_at": "2026-12-30T19:58:03.669556",
-      "last_seen_at": "2026-12-30T19:59:11.618961"
+      "last_seen_at": "2026-12-31T20:16:17.681448"
     },
     {
       "id": 1232019,
@@ -104,7 +1373,7 @@
       "skills": [],
       "posted_at": "2026-12-30T07:17:37",
       "first_seen_at": "2026-12-30T20:10:23.892785",
-      "last_seen_at": "2026-12-30T20:11:17.388195"
+      "last_seen_at": "2026-12-31T20:14:55.119506"
     },
     {
       "id": 1232701,
@@ -149,7 +1418,7 @@
       ],
       "posted_at": "2026-12-29T16:00:00",
       "first_seen_at": "2026-12-30T21:04:33.230334",
-      "last_seen_at": "2026-12-30T21:14:27.431469"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1232580,
@@ -211,7 +1480,7 @@
       ],
       "posted_at": "2026-12-29T16:00:00",
       "first_seen_at": "2026-12-30T21:04:33.230334",
-      "last_seen_at": "2026-12-30T21:22:23.810129"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1232220,
@@ -273,7 +1542,7 @@
       ],
       "posted_at": "2026-12-29T16:00:00",
       "first_seen_at": "2026-12-30T20:46:24.142330",
-      "last_seen_at": "2026-12-30T20:47:25.603586"
+      "last_seen_at": "2026-12-31T20:56:21.982822"
     },
     {
       "id": 1231517,
@@ -327,7 +1596,7 @@
       ],
       "posted_at": "2026-12-29T12:59:09",
       "first_seen_at": "2026-12-30T19:24:49.184375",
-      "last_seen_at": "2026-12-30T19:35:14.151143"
+      "last_seen_at": "2026-12-31T19:28:49.419225"
     },
     {
       "id": 1231428,
@@ -382,7 +1651,7 @@
       ],
       "posted_at": "2026-12-29T12:59:09",
       "first_seen_at": "2026-12-30T19:22:31.208746",
-      "last_seen_at": "2026-12-30T19:45:13.251424"
+      "last_seen_at": "2026-12-31T19:26:45.100358"
     },
     {
       "id": 1231519,
@@ -444,7 +1713,7 @@
       ],
       "posted_at": "2026-12-29T12:55:18",
       "first_seen_at": "2026-12-30T19:24:49.184375",
-      "last_seen_at": "2026-12-30T19:36:03.232772"
+      "last_seen_at": "2026-12-31T19:28:49.419225"
     },
     {
       "id": 1231430,
@@ -509,7 +1778,7 @@
       ],
       "posted_at": "2026-12-29T12:55:18",
       "first_seen_at": "2026-12-30T19:22:31.208746",
-      "last_seen_at": "2026-12-30T19:45:22.848971"
+      "last_seen_at": "2026-12-31T19:26:45.100358"
     },
     {
       "id": 1231493,
@@ -566,7 +1835,7 @@
       ],
       "posted_at": "2026-12-29T12:21:00",
       "first_seen_at": "2026-12-30T19:24:49.184375",
-      "last_seen_at": "2026-12-30T19:39:03.314872"
+      "last_seen_at": "2026-12-31T19:28:49.419225"
     },
     {
       "id": 1230970,
@@ -620,7 +1889,7 @@
       "skills": [],
       "posted_at": "2026-12-29T01:14:53",
       "first_seen_at": "2026-12-29T22:41:09.274500",
-      "last_seen_at": "2026-12-30T22:34:29.518023"
+      "last_seen_at": "2026-12-31T22:58:26.259481"
     },
     {
       "id": 1230971,
@@ -673,7 +1942,7 @@
       "skills": [],
       "posted_at": "2026-12-29T01:12:32",
       "first_seen_at": "2026-12-29T22:41:09.274500",
-      "last_seen_at": "2026-12-30T22:34:29.518023"
+      "last_seen_at": "2026-12-31T22:58:26.259481"
     },
     {
       "id": 1229990,
@@ -728,7 +1997,7 @@
       "skills": [],
       "posted_at": "2026-12-28T16:04:00",
       "first_seen_at": "2026-12-29T19:57:34.451031",
-      "last_seen_at": "2026-12-30T19:58:03.669556"
+      "last_seen_at": "2026-12-31T20:16:17.681448"
     },
     {
       "id": 1230499,
@@ -786,7 +2055,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T20:45:08.029599",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1230395,
@@ -835,7 +2104,7 @@
       "skills": [],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T20:45:08.029599",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1229270,
@@ -910,7 +2179,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:07:15.261127",
-      "last_seen_at": "2026-12-30T19:07:10.794997"
+      "last_seen_at": "2026-12-31T19:09:48.809348"
     },
     {
       "id": 1227853,
@@ -970,7 +2239,7 @@
       ],
       "posted_at": "2026-12-28T03:09:58",
       "first_seen_at": "2026-12-28T19:49:13.622027",
-      "last_seen_at": "2026-12-30T19:17:16.936137"
+      "last_seen_at": "2026-12-31T19:15:19.958409"
     },
     {
       "id": 1228685,
@@ -1023,7 +2292,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1226904,
@@ -1097,7 +2366,7 @@
       ],
       "posted_at": "2026-12-25T16:00:00",
       "first_seen_at": "2026-12-26T19:15:32.682887",
-      "last_seen_at": "2026-12-30T19:13:34.657956"
+      "last_seen_at": "2026-12-31T19:15:52.158062"
     },
     {
       "id": 1225421,
@@ -1150,7 +2419,7 @@
       ],
       "posted_at": "2026-12-25T05:42:27",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-30T19:07:09.574176"
+      "last_seen_at": "2026-12-31T19:09:47.542808"
     },
     {
       "id": 1225424,
@@ -1209,7 +2478,7 @@
       ],
       "posted_at": "2026-12-25T05:32:59",
       "first_seen_at": "2026-12-25T19:07:09.584061",
-      "last_seen_at": "2026-12-30T19:07:09.574176"
+      "last_seen_at": "2026-12-31T19:09:47.542808"
     },
     {
       "id": 1226464,
@@ -1273,7 +2542,7 @@
       ],
       "posted_at": "2026-12-25T01:00:00",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1225438,
@@ -1329,7 +2598,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:08:24.400564",
-      "last_seen_at": "2026-12-30T19:10:13.709478"
+      "last_seen_at": "2026-12-31T19:13:34.237925"
     },
     {
       "id": 1224554,
@@ -1393,7 +2662,7 @@
       ],
       "posted_at": "2026-12-24T04:57:13",
       "first_seen_at": "2026-12-24T20:42:52.070699",
-      "last_seen_at": "2026-12-30T19:56:59.457810"
+      "last_seen_at": "2026-12-31T20:01:04.517064"
     },
     {
       "id": 1223458,
@@ -1450,7 +2719,7 @@
       ],
       "posted_at": "2026-12-23T07:25:04",
       "first_seen_at": "2026-12-23T22:27:07.343170",
-      "last_seen_at": "2026-12-30T22:28:43.712143"
+      "last_seen_at": "2026-12-31T22:52:27.742553"
     },
     {
       "id": 1223030,
@@ -1506,7 +2775,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1222011,
@@ -1555,7 +2824,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1222002,
@@ -1618,7 +2887,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1222000,
@@ -1667,7 +2936,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1221896,
@@ -1729,7 +2998,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1221885,
@@ -1784,7 +3053,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1219702,
@@ -1838,7 +3107,7 @@
       ],
       "posted_at": "2026-12-22T02:28:17",
       "first_seen_at": "2026-12-22T19:08:12.161712",
-      "last_seen_at": "2026-12-30T19:10:11.291611"
+      "last_seen_at": "2026-12-31T19:13:31.253644"
     },
     {
       "id": 1221080,
@@ -1893,7 +3162,7 @@
       "skills": [],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:53:17.238800",
-      "last_seen_at": "2026-12-30T19:52:59.137492"
+      "last_seen_at": "2026-12-31T20:53:14.723484"
     },
     {
       "id": 1220612,
@@ -1948,7 +3217,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1219765,
@@ -2006,7 +3275,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:11:32.526366",
-      "last_seen_at": "2026-12-30T19:13:31.101577"
+      "last_seen_at": "2026-12-31T19:17:24.725084"
     },
     {
       "id": 1219745,
@@ -2064,7 +3333,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:09:48.947943",
-      "last_seen_at": "2026-12-30T19:10:52.240273"
+      "last_seen_at": "2026-12-31T19:14:28.967768"
     },
     {
       "id": 1219732,
@@ -2122,7 +3391,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:09:39.553546",
-      "last_seen_at": "2026-12-30T19:10:43.399288"
+      "last_seen_at": "2026-12-31T19:14:19.133363"
     },
     {
       "id": 1219728,
@@ -2180,7 +3449,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:09:29.968985",
-      "last_seen_at": "2026-12-30T19:10:35.850245"
+      "last_seen_at": "2026-12-31T19:14:08.625752"
     },
     {
       "id": 1219712,
@@ -2238,7 +3507,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:09:05.376830",
-      "last_seen_at": "2026-12-30T19:07:17.976828"
+      "last_seen_at": "2026-12-31T19:08:57.856414"
     },
     {
       "id": 1217868,
@@ -2307,7 +3576,7 @@
       ],
       "posted_at": "2026-12-21T07:26:12",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-30T19:30:08.942206"
+      "last_seen_at": "2026-12-31T19:33:40.773438"
     },
     {
       "id": 1217871,
@@ -2369,7 +3638,7 @@
       ],
       "posted_at": "2026-12-21T07:16:00",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-30T19:30:08.942206"
+      "last_seen_at": "2026-12-31T19:33:40.773438"
     },
     {
       "id": 1219057,
@@ -2425,7 +3694,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1219055,
@@ -2475,7 +3744,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1218973,
@@ -2524,7 +3793,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1217350,
@@ -2581,7 +3850,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-30T19:07:31.142646"
+      "last_seen_at": "2026-12-31T19:09:15.387174"
     },
     {
       "id": 1217336,
@@ -2634,7 +3903,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:56.378098",
-      "last_seen_at": "2026-12-30T19:07:15.284045"
+      "last_seen_at": "2026-12-31T19:09:54.591678"
     },
     {
       "id": 1217306,
@@ -2695,7 +3964,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1217271,
@@ -2747,7 +4016,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1217039,
@@ -2810,7 +4079,7 @@
       ],
       "posted_at": "2026-12-19T01:41:13",
       "first_seen_at": "2026-12-19T21:34:48.910832",
-      "last_seen_at": "2026-12-30T21:36:48.642872"
+      "last_seen_at": "2026-12-31T22:02:33.359420"
     },
     {
       "id": 1217042,
@@ -2884,7 +4153,7 @@
       ],
       "posted_at": "2026-12-19T01:32:20",
       "first_seen_at": "2026-12-19T21:34:48.910832",
-      "last_seen_at": "2026-12-30T21:36:48.642872"
+      "last_seen_at": "2026-12-31T22:02:33.359420"
     },
     {
       "id": 1217044,
@@ -2940,7 +4209,7 @@
       ],
       "posted_at": "2026-12-19T01:06:12",
       "first_seen_at": "2026-12-19T21:34:48.910832",
-      "last_seen_at": "2026-12-30T21:36:48.642872"
+      "last_seen_at": "2026-12-31T22:02:33.359420"
     },
     {
       "id": 1220605,
@@ -3002,7 +4271,7 @@
       ],
       "posted_at": "2026-12-18T08:02:43",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1216054,
@@ -3062,7 +4331,7 @@
       ],
       "posted_at": "2026-12-18T07:27:00",
       "first_seen_at": "2026-12-18T20:32:50.000994",
-      "last_seen_at": "2026-12-30T20:23:09.469447"
+      "last_seen_at": "2026-12-31T20:38:45.297266"
     },
     {
       "id": 1215186,
@@ -3119,7 +4388,7 @@
       ],
       "posted_at": "2026-12-18T06:56:02",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-30T19:07:05.655810"
+      "last_seen_at": "2026-12-31T19:09:33.237905"
     },
     {
       "id": 1216330,
@@ -3179,7 +4448,7 @@
       ],
       "posted_at": "2026-12-18T03:16:39",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1215684,
@@ -3225,7 +4494,7 @@
       ],
       "posted_at": "2026-12-18T01:19:07",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-30T19:47:03.557216"
+      "last_seen_at": "2026-12-31T20:53:29.704728"
     },
     {
       "id": 1220606,
@@ -3287,7 +4556,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1215103,
@@ -3345,7 +4614,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1214621,
@@ -3403,7 +4672,7 @@
       ],
       "posted_at": "2026-12-17T10:43:23",
       "first_seen_at": "2026-12-17T20:46:58.390161",
-      "last_seen_at": "2026-12-30T21:03:10.284938"
+      "last_seen_at": "2026-12-31T21:07:17.502815"
     },
     {
       "id": 1213373,
@@ -3467,7 +4736,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-30T19:14:36.651814"
+      "last_seen_at": "2026-12-31T19:22:33.874572"
     },
     {
       "id": 1213369,
@@ -3534,7 +4803,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-30T19:14:36.651814"
+      "last_seen_at": "2026-12-31T19:22:33.874572"
     },
     {
       "id": 1213284,
@@ -3598,7 +4867,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-30T19:13:25.740199"
+      "last_seen_at": "2026-12-31T19:36:05.497071"
     },
     {
       "id": 1213279,
@@ -3665,7 +4934,7 @@
       ],
       "posted_at": "2026-12-17T07:52:49",
       "first_seen_at": "2026-12-17T19:10:38.264286",
-      "last_seen_at": "2026-12-30T19:13:25.740199"
+      "last_seen_at": "2026-12-31T19:36:05.497071"
     },
     {
       "id": 1213160,
@@ -3718,7 +4987,7 @@
       ],
       "posted_at": "2026-12-17T03:05:05",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-30T19:06:24.063392"
+      "last_seen_at": "2026-12-31T19:08:42.359631"
     },
     {
       "id": 1214088,
@@ -3777,7 +5046,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1214086,
@@ -3834,7 +5103,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1213866,
@@ -3896,7 +5165,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:25:50.235186",
-      "last_seen_at": "2026-12-30T19:36:31.659406"
+      "last_seen_at": "2026-12-31T19:45:18.959493"
     },
     {
       "id": 1213663,
@@ -3943,7 +5212,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1213168,
@@ -3998,7 +5267,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-30T19:06:24.063392"
+      "last_seen_at": "2026-12-31T19:08:42.359631"
     },
     {
       "id": 1212523,
@@ -4059,7 +5328,7 @@
       ],
       "posted_at": "2026-12-16T09:48:00",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-30T20:58:44.486662"
+      "last_seen_at": "2026-12-31T21:12:22.885399"
     },
     {
       "id": 1212311,
@@ -4116,7 +5385,7 @@
       ],
       "posted_at": "2026-12-16T00:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1212310,
@@ -4172,7 +5441,7 @@
       ],
       "posted_at": "2026-12-16T00:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1211465,
@@ -4222,7 +5491,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1211369,
@@ -4275,7 +5544,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1211220,
@@ -4326,7 +5595,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:09:40.229392",
-      "last_seen_at": "2026-12-30T19:11:00.041219"
+      "last_seen_at": "2026-12-31T19:14:39.651020"
     },
     {
       "id": 1211135,
@@ -4377,7 +5646,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:17.785621",
-      "last_seen_at": "2026-12-30T19:05:32.099175"
+      "last_seen_at": "2026-12-31T19:07:39.858288"
     },
     {
       "id": 1209294,
@@ -4440,7 +5709,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-30T19:25:09.965476"
+      "last_seen_at": "2026-12-31T19:29:03.977277"
     },
     {
       "id": 1208676,
@@ -4496,7 +5765,7 @@
       ],
       "posted_at": "2026-12-15T02:45:32",
       "first_seen_at": "2026-12-15T19:11:17.444317",
-      "last_seen_at": "2026-12-30T19:07:13.036922"
+      "last_seen_at": "2026-12-31T19:09:52.222259"
     },
     {
       "id": 1210472,
@@ -4544,7 +5813,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1209357,
@@ -4594,7 +5863,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:31.002339",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1207505,
@@ -4696,7 +5965,7 @@
       "skills": [],
       "posted_at": "2026-12-11T01:53:25",
       "first_seen_at": "2026-12-11T19:10:52.141732",
-      "last_seen_at": "2026-12-30T19:10:08.707135"
+      "last_seen_at": "2026-12-31T19:17:36.040659"
     },
     {
       "id": 1204426,
@@ -4865,7 +6134,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:30:02.600329",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1204206,
@@ -4917,7 +6186,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:28:28.725375",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1205260,
@@ -4969,7 +6238,7 @@
       "skills": [],
       "posted_at": "2026-12-10T07:10:44",
       "first_seen_at": "2026-12-11T21:04:52.315581",
-      "last_seen_at": "2026-12-30T21:06:45.803943"
+      "last_seen_at": "2026-12-31T21:26:23.739540"
     },
     {
       "id": 1205609,
@@ -5021,7 +6290,7 @@
       "skills": [],
       "posted_at": "2026-12-10T05:05:54",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-30T21:08:27.031714"
+      "last_seen_at": "2026-12-31T21:28:26.340323"
     },
     {
       "id": 1201973,
@@ -5076,7 +6345,7 @@
       "skills": [],
       "posted_at": "2026-12-10T02:49:43",
       "first_seen_at": "2026-12-10T19:30:51.840929",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1201950,
@@ -5131,7 +6400,7 @@
       "skills": [],
       "posted_at": "2026-12-10T02:49:43",
       "first_seen_at": "2026-12-10T19:29:18.823184",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1202065,
@@ -5202,7 +6471,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:40:51.815474",
-      "last_seen_at": "2026-12-30T20:28:49.383950"
+      "last_seen_at": "2026-12-31T19:11:10.811776"
     },
     {
       "id": 1202063,
@@ -5264,7 +6533,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:40:51.815474",
-      "last_seen_at": "2026-12-30T20:28:49.383950"
+      "last_seen_at": "2026-12-31T19:11:10.811776"
     },
     {
       "id": 1197054,
@@ -5323,7 +6592,7 @@
       "skills": [],
       "posted_at": "2026-12-08T07:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1196987,
@@ -5382,7 +6651,7 @@
       "skills": [],
       "posted_at": "2026-12-08T07:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1196561,
@@ -5437,7 +6706,7 @@
       ],
       "posted_at": "2026-12-08T06:48:39",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-30T19:09:56.502755"
+      "last_seen_at": "2026-12-31T19:13:12.636959"
     },
     {
       "id": 1197437,
@@ -5493,7 +6762,7 @@
       ],
       "posted_at": "2026-12-08T06:25:41",
       "first_seen_at": "2026-12-08T19:55:51.427004",
-      "last_seen_at": "2026-12-30T21:06:45.803943"
+      "last_seen_at": "2026-12-31T21:26:23.739540"
     },
     {
       "id": 1196488,
@@ -5545,7 +6814,7 @@
       ],
       "posted_at": "2026-12-08T06:00:04",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-30T19:07:12.316011"
+      "last_seen_at": "2026-12-31T19:09:41.340163"
     },
     {
       "id": 1196951,
@@ -5595,7 +6864,7 @@
       ],
       "posted_at": "2026-12-08T03:49:28",
       "first_seen_at": "2026-12-08T19:27:44.284590",
-      "last_seen_at": "2026-12-30T20:08:54.375650"
+      "last_seen_at": "2026-12-31T21:30:24.032724"
     },
     {
       "id": 1201028,
@@ -5644,7 +6913,7 @@
       "skills": [],
       "posted_at": "2026-12-08T03:46:39",
       "first_seen_at": "2026-12-09T21:17:28.119554",
-      "last_seen_at": "2026-12-30T20:23:09.469447"
+      "last_seen_at": "2026-12-31T20:38:45.297266"
     },
     {
       "id": 1198650,
@@ -5699,7 +6968,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-30T21:05:18.040969"
+      "last_seen_at": "2026-12-31T21:07:04.756744"
     },
     {
       "id": 1198648,
@@ -5754,7 +7023,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-30T21:05:18.040969"
+      "last_seen_at": "2026-12-31T21:07:04.756744"
     },
     {
       "id": 1196803,
@@ -5812,7 +7081,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-30T19:28:59.484817"
+      "last_seen_at": "2026-12-31T19:16:47.454881"
     },
     {
       "id": 1196799,
@@ -5870,7 +7139,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-30T19:28:59.484817"
+      "last_seen_at": "2026-12-31T19:16:47.454881"
     },
     {
       "id": 1196483,
@@ -5925,7 +7194,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:15.529836",
-      "last_seen_at": "2026-12-30T19:07:05.655810"
+      "last_seen_at": "2026-12-31T19:09:33.237905"
     },
     {
       "id": 1195832,
@@ -5978,60 +7247,7 @@
       "skills": [],
       "posted_at": "2026-12-07T09:42:46",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1194674,
-      "title": "电气设计岗",
-      "company": "中建中环建设发展集团有限公司",
-      "brand": "中建中环建设发展集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=230338227863552857",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电气设计工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 10000,
-      "skills": [
-        "电力系统分析",
-        "电路原理",
-        "高电压工程",
-        "电机与电力拖动",
-        "AutoCAD绘图软件",
-        "《电力工程电缆设计标准》（GB 50217）、《交流电气装置的接地设计规范》（GB/T 50065）等电气设计常用规范",
-        "电力系统继电保护原理",
-        "二次回路",
-        "电力系统自动化",
-        "AutoCAD",
-        "《继电保护和安全自动装置技术规程》（GB/T 14285）、《电力系统设计自动化技术规程》（DL/T5149）等电气二次相关规范"
-      ],
-      "posted_at": "2026-12-07T00:44:25",
-      "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1195830,
@@ -6090,7 +7306,7 @@
       "skills": [],
       "posted_at": "2026-12-07T00:43:52",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1196021,
@@ -6149,7 +7365,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1195161,
@@ -6207,7 +7423,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:59:50.974295",
-      "last_seen_at": "2026-12-30T20:16:19.900598"
+      "last_seen_at": "2026-12-31T20:11:23.938439"
     },
     {
       "id": 1194637,
@@ -6263,7 +7479,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1194595,
@@ -6360,7 +7576,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:23:10.799224",
-      "last_seen_at": "2026-12-30T19:19:28.500313"
+      "last_seen_at": "2026-12-31T19:23:25.760846"
     },
     {
       "id": 1193909,
@@ -6419,7 +7635,7 @@
       ],
       "posted_at": "2026-12-05T00:59:13",
       "first_seen_at": "2026-12-05T19:55:26.857831",
-      "last_seen_at": "2026-12-30T20:04:48.867680"
+      "last_seen_at": "2026-12-31T20:09:55.871625"
     },
     {
       "id": 1193387,
@@ -6474,7 +7690,7 @@
       ],
       "posted_at": "2026-12-04T10:57:06",
       "first_seen_at": "2026-12-04T21:15:56.139987",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1193389,
@@ -6528,7 +7744,7 @@
       ],
       "posted_at": "2026-12-04T10:53:46",
       "first_seen_at": "2026-12-04T21:15:56.139987",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1192718,
@@ -6588,7 +7804,7 @@
       ],
       "posted_at": "2026-12-04T05:08:32",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1192466,
@@ -6643,7 +7859,7 @@
       "skills": [],
       "posted_at": "2026-12-04T02:32:39",
       "first_seen_at": "2026-12-04T20:04:52.401411",
-      "last_seen_at": "2026-12-30T20:04:48.867680"
+      "last_seen_at": "2026-12-31T20:09:55.871625"
     },
     {
       "id": 1192714,
@@ -6702,61 +7918,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1188645,
-      "title": "电气工程师",
-      "company": "厦门海辰储能科技股份有限公司",
-      "brand": "厦门海辰储能科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gYuPJ1BLWyT14ukgA1ZulIf.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229795406895125053",
-      "status": "open",
-      "cities": [
-        "厦门"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "厦门"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电气工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "电气工程及其自动化"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "电力电子、电气工程及其自动化、电力系统分析、自动控制、继电保护等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语CET-4",
-        "文档表达能力"
-      ],
-      "posted_at": "2026-12-03T15:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1190222,
@@ -6806,7 +7968,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:58:06",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1185640,
@@ -6859,7 +8021,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1185628,
@@ -6924,7 +8086,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1184010,
@@ -6980,7 +8142,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-30T19:05:46.641298"
+      "last_seen_at": "2026-12-31T19:08:00.842621"
     },
     {
       "id": 1191403,
@@ -7040,378 +8202,7 @@
       ],
       "posted_at": "2026-12-03T02:54:15",
       "first_seen_at": "2026-12-03T19:45:00.049322",
-      "last_seen_at": "2026-12-30T22:34:49.993249"
-    },
-    {
-      "id": 1215473,
-      "title": "巡检操作员（电力系统自动化）",
-      "company": "青铜峡铝业发电有限责任公司",
-      "brand": "青铜峡铝业发电",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/32HTLM3q3ecA402cPP1koagR.jpg",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229763365918999161",
-      "status": "open",
-      "cities": [
-        "吴忠"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "宁夏",
-          "city": "吴忠"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电力工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "117CvKmE.116j7kWg/117CvKmE.113G6nRH",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-03T01:33:25",
-      "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
-    },
-    {
-      "id": 1215474,
-      "title": "集控运行员（电力系统自动化）",
-      "company": "国电投宁夏能源铝业有限公司临河发电分公司",
-      "brand": "国电投宁夏能源铝业有限公司临河发电分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229763147815191161",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": null,
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-03T01:31:14",
-      "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
-    },
-    {
-      "id": 1215387,
-      "title": "集控运行员（电力系统自动化）",
-      "company": "国电投宁夏能源铝业有限公司临河发电分公司",
-      "brand": "国电投宁夏能源铝业有限公司临河发电分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229763147815191161",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电力工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-03T01:31:14",
-      "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
-    },
-    {
-      "id": 1186188,
-      "title": "设计科研岗（电气自控方向）——天津本部（2027届应届毕业生）",
-      "company": "中国市政工程华北设计研究总院有限公司",
-      "brand": "中国市政工程华北设计研究总院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2gtmMm3wl3Gx3tSiNl3R9j3i.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229665973542588409",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电气设计工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "能源动力类",
-        "电气工程及其自动化",
-        "电子信息类",
-        "自动化"
-      ],
-      "graduation_requirement": "设计科研岗（电气自控方向）——天津本部（2027届应届毕业生）",
-      "major_requirement": "电气工程、自动化、电力电子与电力传动、电子信息、能源动力等相关专业，硕士研究生及以上学历；同等条件下重点院校毕业或专业成绩优异者优先考虑",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "供配电、自控基础理论与电气、自控国家及行业规范",
-        "CAD",
-        "电气计算软件",
-        "图纸识读",
-        "方案理解能力",
-        "技术文档编写"
-      ],
-      "posted_at": "2026-12-02T07:23:35",
-      "first_seen_at": "2026-12-03T16:37:54.334050",
-      "last_seen_at": "2026-12-30T19:27:07.606917"
-    },
-    {
-      "id": 1185004,
-      "title": "控制工程设计师",
-      "company": "航天科技控股集团股份有限公司",
-      "brand": "航天科技控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
-      "company_tags": [
-        "unicorn",
-        "listed",
-        "ai_startup"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229669177034543095",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "自动化工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "工学",
-        "电气类",
-        "通信工程"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "硕士，控制、电气、通信等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "自动控制原理",
-        "方案设计思维"
-      ],
-      "posted_at": "2026-12-02T01:00:00",
-      "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-30T19:15:06.359775"
-    },
-    {
-      "id": 1184186,
-      "title": "控制工程设计师",
-      "company": "航天科技控股集团股份有限公司",
-      "brand": "航天科技控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229669177034543095",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "自动化工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "工学",
-        "电气类",
-        "通信工程"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "硕士，控制、电气、通信等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "自动控制原理",
-        "方案设计思维"
-      ],
-      "posted_at": "2026-12-02T01:00:00",
-      "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-30T19:07:31.142646"
-    },
-    {
-      "id": 1184388,
-      "title": "电气设备管理（太钢天管）",
-      "company": "太原钢铁（集团）有限公司",
-      "brand": "太原钢铁",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bqner2rGWhdVah2T3fWqZa.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9537848&jobid=174388694",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电气工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "电气类",
-        "电气工程及其自动化",
-        "自动化"
-      ],
-      "graduation_requirement": "经验要求：在校生/应届生\n2027年全日制应届本科及以上学历，电气、自动化等相关专业。",
-      "major_requirement": "2027年全日制应届本科及以上学历，电气、自动化等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "大学英语四级"
-      ],
-      "posted_at": "2026-12-02T00:00:00",
-      "first_seen_at": "2026-12-03T16:02:13.549051",
-      "last_seen_at": "2026-12-30T19:06:52.113805"
+      "last_seen_at": "2026-12-31T22:58:56.392330"
     }
   ]
 }
